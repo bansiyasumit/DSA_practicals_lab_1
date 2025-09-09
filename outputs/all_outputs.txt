@@ -1,0 +1,66 @@
+===== GCD_recursion_48_18.txt =====
+Enter two numbers: The GCD of 48 and 18 is 6
+
+===== Sum_Digits_recursion_12345.txt =====
+Enter a number: The sum of the digits of 12345 is 15
+
+===== all_outputs.txt =====
+
+===== calculator_add.txt =====
+Enter an operator (+, -, *, /): Enter two numbers: Error! operator is not correct
+
+===== check_prime_29.txt =====
+Enter a number: 29 is a prime number.
+
+===== count_digit_12345.txt =====
+Enter a number: The number of digits in the number is 5
+
+===== count_vowels_line.txt =====
+String: Hello World
+Number of vowels: 3
+
+===== electricity_bill_250.txt =====
+Enter the number of units: Total bill: Rs 1700.00
+
+===== even_odd_7.txt =====
+Enter a number: The number is odd
+
+===== factorial_5.txt =====
+Enter a number: The factorial of 5 is 120
+
+===== factorial_recursion_5.txt =====
+Enter a number: The factorial of 5 is 120
+
+===== fibonacci_recursion_10.txt =====
+Enter number of terms: Fibonacci series: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34
+
+===== fibonacci_series_10.txt =====
+Enter a number: 0 1 1 2 3 5 8 13 21 34 
+===== find_maximum_array_5_elems.txt =====
+Enter the size of array: Enter 5 elements:
+Element 1: Element 2: Element 3: Element 4: Element 5: 
+Array elements: 12 7 19 3 11 
+The maximum element in the array is 19
+
+===== hello_world.txt =====
+Hello, World!
+
+===== largest_of_three_7_15_3.txt =====
+Enter three numbers: The largest number is 15
+
+===== palindrome_12321.txt =====
+Enter a number: The number is a palindrome
+
+===== recursive_binary_search_target_12.txt =====
+Element is present at index 5
+
+===== reverse_number_987654.txt =====
+Enter a number: The reverse of the number is 456789
+
+===== sum_of_digit_12345.txt =====
+Enter a number: The sum of the digits in the number is 15
+
+===== swap_two_numbers_12_5.txt =====
+Enter two numbers: Before swapping: a = 12, b = 5
+After swapping: a = 5, b = 12
+
