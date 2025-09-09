@@ -1,0 +1,2 @@
+Enter two numbers: Before swapping: a = 12, b = 5
+After swapping: a = 5, b = 12

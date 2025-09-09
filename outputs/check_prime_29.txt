@@ -1,0 +1,1 @@
+Enter a number: 29 is a prime number.
